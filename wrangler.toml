@@ -1,0 +1,8 @@
+name = "entretiempo-nuvio"
+main = "src/worker.js"
+compatibility_date = "2026-12-22"
+workers_dev = true
+
+[vars]
+REGION = "UY"
+LANGUAGE = "es-419"
